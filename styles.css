@@ -538,6 +538,12 @@ footer {
     font-size: 0.9rem;
 }
 
+/* Links in the footer note: readable on the dark background (not the browser's blue) */
+.footer-bottom a {
+    color: #ccc;
+    text-decoration: underline;
+}
+
 /* Hero: side padding and the app screenshot, which never overflows on phones */
 .hero-content,
 .hero-image {
