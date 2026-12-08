@@ -1,0 +1,3 @@
+# GitHub Pages (Jekyll): internal docs stay in the repo, off the public site.
+exclude:
+  - README.md

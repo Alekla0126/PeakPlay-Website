@@ -1,6 +1,10 @@
-# PeakPlay NFL - Official Website & Privacy Policies
+# PeakPlay - Website & Privacy Policies
 
 This directory contains the PeakPlay website and policies for version 1.5, including Fantasy accounts, Premium subscriptions, privacy controls and account deletion. Deployment uses GitHub Pages from main.
+
+Marcas: el sitio no usa la marca de ninguna liga ni logos de equipos o ligas
+(la app anterior se suspendió por eso). Solo el aviso de no afiliación puede
+nombrar a la liga. Imágenes: capturas actuales de Play, con los escudos propios.
 
 ## 🌟 Website Structure
 
@@ -13,11 +17,14 @@ web_policies/
 ├── terms-conditions-en.html        # English terms draft
 ├── delete-account.html             # Bilingual external deletion request
 ├── styles.css                      # Professional CSS styling
+├── robots.txt / sitemap.xml        # Crawling: public pages only
+├── _config.yml                     # GitHub Pages: keeps README.md off the site
 ├── assets/                         # Images and resources
-│   ├── google_play_store_icon.png  # Official app icon (512x512)
-│   ├── google-play-badge.png       # Official Google Play badge
-│   └── logo.png                    # Legacy logo (backup)
-└── README.md                       # This documentation
+│   ├── logo.png                    # App icon as on Google Play (256 px)
+│   ├── app-screenshot.jpg          # Hero: current Play screenshot, own team badges
+│   ├── og-image.jpg                # Share preview (Play feature graphic)
+│   └── google-play-badge.png       # Official Google Play badge
+└── README.md                       # This documentation (not published)
 ```
 
 ## Páginas Incluidas
@@ -128,7 +135,7 @@ Para preguntas sobre este sitio web:
 
 ## Licencia
 
-Este sitio web es parte de PeakPlay NFL y está sujeto a los términos y condiciones de la aplicación.
+Este sitio web es parte de PeakPlay y está sujeto a los términos y condiciones de la aplicación.
 
 ---
 

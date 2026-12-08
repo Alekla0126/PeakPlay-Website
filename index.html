@@ -1,9 +1,41 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PeakPlay - Live American Football Scores</title>
+    <title>PeakPlay: American Football Live Scores, Schedules &amp; Stats</title>
+    <meta name="description" content="American football live scores, schedules, stats and alerts in a free Android app. Follow live, final and upcoming games, standings and your teams.">
+    <link rel="canonical" href="https://peakplay.alekla.com/">
+    <meta property="og:site_name" content="PeakPlay">
+    <meta property="og:title" content="PeakPlay: American Football Live Scores, Schedules &amp; Stats">
+    <meta property="og:description" content="Live, final and upcoming games, match alerts, standings and stat leaders. Free on Android.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://peakplay.alekla.com/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://peakplay.alekla.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="500">
+    <meta property="og:image:alt" content="PeakPlay: live football scores">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PeakPlay: American Football Live Scores, Schedules &amp; Stats">
+    <meta name="twitter:description" content="Live, final and upcoming games, match alerts, standings and stat leaders. Free on Android.">
+    <meta name="twitter:image" content="https://peakplay.alekla.com/assets/og-image.jpg">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "PeakPlay: Football Live Scores",
+        "url": "https://peakplay.alekla.com/",
+        "inLanguage": "en",
+        "description": "American football live scores, schedules, stats and match alerts.",
+        "operatingSystem": "Android",
+        "applicationCategory": "SportsApplication",
+        "image": "https://peakplay.alekla.com/assets/logo.png",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.peakplay.football",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@type": "Organization", "name": "The Alchemist Code", "url": "https://thealchemistcode.org/" }
+    }
+    </script>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
@@ -12,7 +44,7 @@
         <nav class="navbar">
             <div class="nav-container">
                 <div class="nav-logo">
-                    <img src="assets/logo.png" alt="PeakPlay" class="logo">
+                    <img src="assets/logo.png" alt="PeakPlay" class="logo" width="40" height="40">
                     <span class="brand-name">PeakPlay</span>
                 </div>
                 <ul class="nav-menu">
@@ -34,11 +66,11 @@
     <main>
         <section id="home" class="hero">
             <div class="hero-content">
-                <h1>PeakPlay</h1>
-                <p class="hero-subtitle">Your American Football Companion</p>
+                <h1>PeakPlay: American Football Live Scores</h1>
+                <p class="hero-subtitle">Scores, schedules, stats and alerts in one app</p>
                 <p class="hero-description">
-                    Stay up-to-date with live scores, team stats, player information, 
-                    breaking news, and everything you need to follow American football like never before.
+                    Follow live, final and upcoming games, get match alerts for your teams,
+                    and check standings, rosters and stat leaders all season long.
                 </p>
                 <div class="cta-buttons">
                     <a href="#download" class="btn btn-primary">Get App Now</a>
@@ -46,7 +78,7 @@
                 </div>
             </div>
             <div class="hero-image">
-                <img src="assets/app-mockup.png" alt="PeakPlay App" class="app-mockup">
+                <img src="assets/app-screenshot.jpg" alt="PeakPlay live scores screen with live, final and upcoming games" class="app-mockup" width="300" height="533">
             </div>
         </section>
 
@@ -57,32 +89,32 @@
                     <div class="feature-card">
                         <div class="feature-icon">🏈</div>
                         <h3>Live Scores</h3>
-                        <p>Follow all games in real-time with instant updates and notifications</p>
+                        <p>Live, final and upcoming games with quarter scores, drives and individual plays</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔔</div>
+                        <h3>Match Alerts</h3>
+                        <p>Choose your teams and notifications. Live scores and match alerts are free, without an account</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📅</div>
+                        <h3>Schedules</h3>
+                        <p>Team schedules with local kickoff times, so you know when every game starts</p>
                     </div>
                     <div class="feature-card">
                         <div class="feature-icon">📊</div>
-                        <h3>Complete Stats</h3>
-                        <p>Access detailed team and player statistics with historical data</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">📰</div>
-                        <h3>Breaking News</h3>
-                        <p>Stay informed with the latest American football news and updates</p>
+                        <h3>Stats and Leaders</h3>
+                        <p>Standings, the playoff picture and passing, rushing and receiving leaders</p>
                     </div>
                     <div class="feature-card">
                         <div class="feature-icon">👥</div>
-                        <h3>Player Profiles</h3>
-                        <p>Detailed information for active players and team rosters</p>
+                        <h3>Teams and Rosters</h3>
+                        <p>Records, rosters and schedules for every team, plus player search</p>
                     </div>
                     <div class="feature-card">
-                        <div class="feature-icon">🏆</div>
-                        <h3>League Leaders</h3>
-                        <p>Track top performers across all statistical categories</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">⚡</div>
-                        <h3>Fast Interface</h3>
-                        <p>Smooth navigation with mobile-optimized design</p>
+                        <div class="feature-icon">📱</div>
+                        <h3>Score Widget</h3>
+                        <p>Add the score widget to your home screen and check games at a glance</p>
                     </div>
                 </div>
             </div>
@@ -91,15 +123,15 @@
         <section id="download" class="download">
             <div class="container">
                 <h2>Get PeakPlay</h2>
-                <p>Download now and never miss a moment of the season!</p>
+                <p>Download now and follow the whole season.</p>
                 <div class="download-buttons">
-                    <a href="https://play.google.com/store/apps/details?id=com.peakplay.football" class="google-play-button" target="_blank">
-                        <img src="assets/google-play-badge.png" alt="Get it on Google Play" class="play-badge">
+                    <a href="https://play.google.com/store/apps/details?id=com.peakplay.football&amp;referrer=utm_source%3Dpeakplay.alekla.com%26utm_medium%3Dweb%26utm_campaign%3Dlanding" class="google-play-button" target="_blank" rel="noopener">
+                        <img src="assets/google-play-badge.png" alt="Get it on Google Play" class="play-badge" width="207" height="80">
                     </a>
                 </div>
                 <div class="app-info">
                     <div class="app-icon">
-                        <img src="assets/logo.png" alt="PeakPlay Icon" class="app-icon-img">
+                        <img src="assets/logo.png" alt="PeakPlay Icon" class="app-icon-img" width="80" height="80">
                     </div>
                     <div class="app-details">
                         <h3>PeakPlay</h3>
@@ -107,12 +139,12 @@
                         <div class="app-features">
                             <span class="feature-tag">Free</span>
                             <span class="feature-tag">Sports</span>
-                            <span class="feature-tag">Real-time</span>
+                            <span class="feature-tag">Android</span>
                         </div>
                     </div>
                 </div>
                 <p class="download-note">
-                    Available on Android • Coming soon to iOS App Store
+                    Available on Android through Google Play
                 </p>
             </div>
         </section>
@@ -123,22 +155,21 @@
                 <div class="about-content">
                     <div class="about-text">
                         <p>
-                            PeakPlay is a mobile application developed by football fans for football fans. 
-                            Our goal is to provide the most comprehensive and user-friendly experience 
-                            to follow your favorite sport.
+                            PeakPlay is an independent app built by football fans for football fans,
+                            to follow the American football season in one place.
                         </p>
                         <p>
-                            The app uses publicly available sports data to keep scores accurate and up to date. 
-                            From live scores to historical statistics, we have everything you need in one place.
+                            The app uses publicly available sports data to keep scores up to date during games.
+                            From live scores to the playoff picture, the season is a tap away.
                         </p>
-                        <h3>Why Choose PeakPlay?</h3>
+                        <h3>Why PeakPlay?</h3>
                         <ul>
-                            <li>✅ Reliable, up-to-date data</li>
-                            <li>✅ Real-time updates and notifications</li>
-                            <li>✅ Intuitive and modern interface</li>
-                            <li>✅ Completely free with no registration required</li>
-                            <li>✅ Multi-language support</li>
-                            <li>✅ Optimized for all devices</li>
+                            <li>✅ Free live scores and match alerts, no account needed</li>
+                            <li>✅ Standings, the playoff picture and stat leaders</li>
+                            <li>✅ Weekly pick'em and a home screen score widget</li>
+                            <li>✅ Premium: private Fantasy leagues with friends and no ads, with a 7-day free trial for eligible new subscribers</li>
+                            <li>✅ No entry fees, wagers or cash prizes</li>
+                            <li>✅ In English and Spanish</li>
                         </ul>
                     </div>
                 </div>
@@ -151,7 +182,7 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <div class="footer-logo">
-                        <img src="assets/logo.png" alt="PeakPlay" class="logo">
+                        <img src="assets/logo.png" alt="PeakPlay" class="logo" width="40" height="40">
                         <span class="brand-name">PeakPlay</span>
                     </div>
                     <p>Your American football companion app</p>
@@ -160,7 +191,7 @@
                     <h4>Legal Links</h4>
                     <ul>
                         <li><a href="privacy-policy-en.html">Privacy Policy</a></li>
-                        <li><a href="terms-conditions-en.html">Terms & Conditions</a></li>
+                        <li><a href="terms-conditions-en.html">Terms &amp; Conditions</a></li>
                         <li><a href="mailto:support@alekla.com">Contact</a></li>
                     </ul>
                 </div>
@@ -174,7 +205,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 PeakPlay. All rights reserved. Built by <a href="https://thealchemistcode.org/en/">The Alchemist Code</a>.</p>
+                <p>&copy; 2026 PeakPlay. All rights reserved. Built by <a href="https://thealchemistcode.org/en/">The Alchemist Code</a>.</p>
                 <p class="disclaimer">
                     PeakPlay is an independent app and is not affiliated with, endorsed by or sponsored by any league, team or player. PeakPlay does not use league or team logos.
                 </p>
